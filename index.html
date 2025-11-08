@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生日祝福 - 特别的日子，特别的你</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 粒子背景 -->
+    <div id="particles-js"></div>
+
+    <!-- 主容器 -->
+    <div class="container">
+        <!-- 标题区 -->
+        <header class="header">
+            <h1 class="main-title">生日快乐！</h1>
+            <div class="subtitle">愿你的每一天都充满阳光和欢笑</div>
+            <div class="date-display">
+                <span id="currentDate"></span>
+            </div>
+        </header>
+
+        <!-- 照片展示区 -->
+        <section class="photo-gallery">
+            <h2>美好回忆</h2>
+            <div class="gallery-container">
+                <div class="photo-frame" data-index="0">
+                    <div class="photo" style="background-image: url('1.png'); background-size: cover; background-position: center;"></div>
+                    <div class="photo-caption">开心的笑容</div>
+                </div>
+                <div class="photo-frame" data-index="1">
+                    <div class="photo" style="background-image: url('2.png'); background-size: cover; background-position: center;"></div>
+                    <div class="photo-caption">美好时光</div>
+                </div>
+                <div class="photo-frame" data-index="2">
+                    <div class="photo" style="background-image: url('3.png'); background-size: cover; background-position: center;"></div>
+                    <div class="photo-caption">珍贵回忆</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 祝福卡片区 -->
+        <section class="greeting-card">
+            <div class="card">
+                <div class="card-front">
+                    <div class="card-title">生日祝福</div>
+                    <div class="card-icon">🎂</div>
+                </div>
+                <div class="card-inside">
+                    <h3>亲爱的朋友，</h3>
+                    <p id="dynamicGreeting">在这个特别的日子里，我想对你说...</p>
+                     <p id="dynamicGreeting">或许</p>
+                     <p id="dynamicGreeting">我曾经喜欢过你，我不知道你是否喜欢我。</p>
+                     <p id="dynamicGreeting">但这都不重要，在这个特殊的日子里，祝你生日快乐。</p>
+                      <p id="dynamicGreeting">祝你天天开心，身体健康，无忧无虑。</p>
+                       <p id="dynamicGreeting">祝你与你的小英英长长久久。</p>
+                        <p id="dynamicGreeting">总之，祝你生日快乐🎂。</p>
+                    <div class="signature">
+                        <span>永远祝福你的</span>
+                        <span class="sender-name">好朋友</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 满屏祝福生成器 -->
+        <section class="fullscreen-blessing">
+            <h2>为 代梓彤 生成满屏祝福</h2>
+            <div class="blessing-controls">
+                <div class="fixed-name">
+                    <span class="name-label">寿星：</span>
+                    <span class="name-value">代梓彤</span>
+                </div>
+                <button id="generateFullscreen">生成满屏祝福</button>
+            </div>
+            <div class="blessing-preview" id="blessingPreview">
+                <p>点击上方按钮，为 代梓彤 生成满屏的生日祝福效果！</p>
+            </div>
+        </section>
+
+        <!-- 满屏祝福效果容器 -->
+        <div id="fullscreenEffect" class="fullscreen-effect"></div>
+
+        <!-- 3D蛋糕动画 -->
+        <div class="cake-container">
+            <div class="cake">
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 祝福动画 -->
+        <div class="floating-balloons">
+            <div class="balloon balloon1">🎈</div>
+            <div class="balloon balloon2">🎈</div>
+            <div class="balloon balloon3">🎈</div>
+        </div>
+
+        <!-- 烟花效果 -->
+        <div class="fireworks"></div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>制作于 <span id="currentYear"></span> - 特别为你</p>
+        <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-qq"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
